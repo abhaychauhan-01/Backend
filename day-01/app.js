@@ -6,6 +6,7 @@ const morgan=require('morgan');
 app.use('/product',products);
 app.use('/order',orders);
 app.use(morgan('dev'));
+
 app.use('/home',(req,res,next)=>{
     res.send('Backend-Series');
 });
