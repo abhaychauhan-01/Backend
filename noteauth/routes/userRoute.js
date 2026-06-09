@@ -1,7 +1,6 @@
 const express = require("express");
 const router = express.Router();
 const Note = require("../models/Note");
-const notes = [];
 router.get("/", async (req, res, next) => {
   try {
     const notes = await Note.find();
