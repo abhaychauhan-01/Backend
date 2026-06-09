@@ -2,6 +2,7 @@ const express = require("express");
 const router = express.Router();
 const Note = require("../models/Note");
 const {register,login}=require("../controller/user.controller");
+
 router.post('/register',register);
 router.post('/login',login);
 router.get("/", async (req, res, next) => {
